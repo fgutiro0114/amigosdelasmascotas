@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Gestión de paseadores, mascotas y citas de Mascotas y Mascoticas.">
+  <meta name="theme-color" content="#176b45">
+  <title>Gestión de paseos | Mascotas y Mascoticas</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- ===== CABECERA DE GESTIÓN ===== -->
+  <header class="cabecera" id="inicio">
+    <div class="barra-superior">
+      <div class="contenedor barra-superior__contenido">
+        <p>🐾 Mascotas y Mascoticas</p>
+        <div class="barra-superior__enlaces">
+          <a href="index.html">Volver a la página principal</a>
+        </div>
+      </div>
+    </div>
+    <nav class="navegacion" aria-label="Navegación de gestión">
+      <div class="contenedor navegacion__contenido">
+        <a class="marca" href="index.html" aria-label="Mascotas y Mascoticas, página principal">
+          <img src="img/logo.svg" alt="Mascotas y Mascoticas, logo de perro y gato" width="250" height="68">
+        </a>
+        <a class="boton boton--nav" href="index.html">Volver al sitio <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="seccion gestion gestion-pagina">
+    <div class="contenedor">
+      <div class="gestion__panel">
+        <div class="gestion-pagina__cabecera">
+          <p class="ceja">Administración del servicio</p>
+          <h1>Gestión de paseos</h1>
+          <p>Administra paseadores, mascotas y citas desde un mismo lugar.</p>
+        </div>
+        <div class="gestion__contenido">
+          <p class="gestion__aviso">Los datos se guardan en la API local. Inicia el servidor de Python para usar estos módulos.</p>
+
+          <!-- ===== MÓDULO DE PASEADORES ===== -->
+          <section class="gestion__seccion" aria-labelledby="titulo-paseadores">
+            <h2 id="titulo-paseadores">Paseadores</h2>
+            <form id="formPaseador">
+              <fieldset>
+                <legend>Datos del paseador</legend>
+                <label>Nombre <input id="paseadorNombre" autocomplete="name" required></label>
+                <label>Teléfono <input id="paseadorTelefono" type="tel" autocomplete="tel" required></label>
+                <label>Zona <input id="paseadorZona" required></label>
+                <label>Precio <input id="paseadorPrecio" type="number" min="1" required></label>
+                <button class="boton boton--verde" id="btnPaseador">Guardar</button>
+              </fieldset>
+            </form>
+            <div class="lista-registros" id="paseadores" aria-live="polite"></div>
+          </section>
+
+          <!-- ===== MÓDULO DE MASCOTAS ===== -->
+          <section class="gestion__seccion" aria-labelledby="titulo-mascotas">
+            <h2 id="titulo-mascotas">Mascotas</h2>
+            <form id="formMascota">
+              <fieldset>
+                <legend>Datos de la mascota</legend>
+                <label>Nombre <input id="mascotaNombre" required></label>
+                <label>Raza <input id="mascotaRaza" required></label>
+                <label>Edad <input id="mascotaEdad" type="number" min="0" required></label>
+                <label>Dueño <input id="mascotaDueno" required></label>
+                <button class="boton boton--verde" id="btnMascota">Guardar</button>
+              </fieldset>
+            </form>
+            <div class="lista-registros" id="mascotas" aria-live="polite"></div>
+          </section>
+
+          <!-- ===== MÓDULO DE CITAS ===== -->
+          <section class="gestion__seccion" aria-labelledby="titulo-citas">
+            <h2 id="titulo-citas">Citas</h2>
+            <form id="formCita">
+              <fieldset>
+                <legend>Agendar un paseo</legend>
+                <label>Mascota <select id="citaMascota" required><option value="">Mascota</option></select></label>
+                <label>Paseador <select id="citaPaseador" required><option value="">Paseador</option></select></label>
+                <label>Fecha <input id="citaFecha" type="date" required></label>
+                <button class="boton boton--verde" id="btnCita">Agendar</button>
+              </fieldset>
+            </form>
+            <div class="lista-registros" id="citas" aria-live="polite"></div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== PIE DE PÁGINA ===== -->
+  <footer class="pie">
+    <div class="contenedor pie__final">
+      <a class="marca marca--pie" href="index.html"><img src="img/logo.svg" alt="Mascotas y Mascoticas" width="250" height="68"></a>
+      <span>© <span id="anioActual"></span> Mascotas y Mascoticas</span>
+    </div>
+  </footer>
+
+  <script src="gestion.js"></script>
+</body>
+</html>

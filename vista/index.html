@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Paseos felices y cuidados para perros y gatos con Mascotas y Mascoticas.">
+  <meta name="theme-color" content="#176b45">
+  <title>Mascotas y Mascoticas | Paseos con cariño</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- ===== CABECERA DOBLE ===== -->
+  <header class="cabecera" id="inicio">
+    <div class="barra-superior">
+      <div class="contenedor barra-superior__contenido">
+        <p>🐾 Paseos para perros y gatos, con cuidado y cariño</p>
+        <div class="barra-superior__enlaces">
+          <a href="#contacto">Atención con reserva</a>
+          <a href="#reserva">Agenda tu paseo</a>
+          <a class="gestion-enlace" href="gestion.html" target="_blank" rel="noopener noreferrer">Gestión de paseos</a>
+        </div>
+      </div>
+    </div>
+    <nav class="navegacion" aria-label="Navegación principal">
+      <div class="contenedor navegacion__contenido">
+        <a class="marca" href="#inicio" aria-label="Mascotas y Mascoticas, inicio">
+          <img src="img/logo.svg" alt="Mascotas y Mascoticas, logo de perro y gato" width="250" height="68">
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="menuPrincipal" aria-label="Abrir menú">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="menu" id="menuPrincipal">
+          <a href="#servicios">Servicios</a>
+          <a href="#como-funciona">Cómo funciona</a>
+          <a href="#planes">Planes</a>
+          <a href="#preguntas">Preguntas</a>
+          <a class="boton boton--nav" href="#reserva">Reservar paseo <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== PORTADA CON SLIDER ===== -->
+    <section class="hero" aria-label="Paseos para mascotas">
+      <div class="hero__fondos" aria-hidden="true">
+        <div class="hero__fondo hero__fondo--activo hero__fondo--perro-a"></div>
+        <div class="hero__fondo hero__fondo--gato"></div>
+        <div class="hero__fondo hero__fondo--perro-b"></div>
+      </div>
+      <div class="hero__velo"></div>
+      <div class="contenedor hero__contenido">
+        <p class="ceja hero__ceja">Su bienestar también se pasea</p>
+        <div class="diapositiva diapositiva--activa">
+          <h1>Más paseos.<br><em>Más colitas felices.</em></h1>
+          <p>Un paseo seguro, alegre y hecho a la medida de tu mascota.</p>
+          <a class="boton boton--claro" href="#reserva">Quiero reservar <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="diapositiva">
+          <h1>Cuidado atento<br><em>en cada paso.</em></h1>
+          <p>Perros y gatos reciben tiempo, compañía y cariño.</p>
+          <a class="boton boton--claro" href="#servicios">Conoce los servicios <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="diapositiva">
+          <h1>Tu mascota feliz.<br><em>Tú, más tranquilo.</em></h1>
+          <p>Coordinamos el paseo pensando en sus rutinas y necesidades.</p>
+          <a class="boton boton--claro" href="#como-funciona">Así funciona <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="slider-controles">
+          <button class="slider-flecha" id="sliderAnterior" type="button" aria-label="Diapositiva anterior">←</button>
+          <div class="slider-puntos" aria-label="Elegir diapositiva">
+            <button class="slider-punto slider-punto--activo" type="button" aria-label="Ir a diapositiva 1"></button>
+            <button class="slider-punto" type="button" aria-label="Ir a diapositiva 2"></button>
+            <button class="slider-punto" type="button" aria-label="Ir a diapositiva 3"></button>
+          </div>
+          <button class="slider-flecha" id="sliderSiguiente" type="button" aria-label="Diapositiva siguiente">→</button>
+          <span class="slider-indice"><span id="slideActual">01</span> / 03</span>
+        </div>
+      </div>
+      <a class="hero__bajada" href="#servicios" aria-label="Desplazarse a servicios">↓</a>
+      <div class="hero__etiqueta">Paseos con cariño <span>♥</span></div>
+    </section>
+
+    <!-- ===== CINTA DE CONFIANZA ===== -->
+    <section class="cinta" aria-label="Nuestros valores">
+      <div class="contenedor cinta__contenido">
+        <span>✳ Cuidado cercano</span><i>•</i><span>✳ Paseos a su ritmo</span><i>•</i><span>✳ Perros y gatos</span><i>•</i><span>✳ Más momentos felices</span>
+      </div>
+    </section>
+
+    <!-- ===== SERVICIOS ===== -->
+    <section class="seccion servicios" id="servicios">
+      <div class="contenedor">
+        <div class="encabezado-seccion aparece">
+          <p class="ceja">Paseos para cada personalidad</p>
+          <h2>Un plan bonito para <em>cada mascota.</em></h2>
+          <p>Escoge el tipo de compañía que mejor se adapta a su energía, su rutina y su forma de explorar.</p>
+        </div>
+        <div class="rejilla-servicios">
+          <article class="tarjeta-servicio aparece">
+            <div class="servicio-icono servicio-icono--menta">🐕</div><span class="numero-tarjeta">01</span>
+            <h3>Paseo individual</h3><p>Un recorrido tranquilo y personalizado, con toda la atención puesta en tu mascota.</p>
+            <a href="#reserva">Consultar disponibilidad <span>↗</span></a>
+          </article>
+          <article class="tarjeta-servicio tarjeta-servicio--destacada aparece">
+            <div class="servicio-icono servicio-icono--crema">🐾</div><span class="numero-tarjeta">02</span>
+            <h3>Paseo de exploración</h3><p>Olores, movimiento y nuevos rincones para despertar su curiosidad de forma segura.</p>
+            <a href="#reserva">Consultar disponibilidad <span>↗</span></a>
+          </article>
+          <article class="tarjeta-servicio aparece">
+            <div class="servicio-icono servicio-icono--rosa">🐈</div><span class="numero-tarjeta">03</span>
+            <h3>Visita para gatos</h3><p>Compañía y juego en casa para los michis que prefieren su espacio conocido.</p>
+            <a href="#reserva">Consultar disponibilidad <span>↗</span></a>
+          </article>
+          <article class="tarjeta-servicio aparece">
+            <div class="servicio-icono servicio-icono--amarillo">🌿</div><span class="numero-tarjeta">04</span>
+            <h3>Paseo en compañía</h3><p>Un paseo compartido para mascotas sociables, con grupos pequeños y supervisión cercana.</p>
+            <a href="#reserva">Consultar disponibilidad <span>↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CÓMO FUNCIONA ===== -->
+    <section class="seccion proceso" id="como-funciona">
+      <div class="contenedor proceso__rejilla">
+        <div class="proceso__texto aparece">
+          <p class="ceja">Sencillo desde el primer momento</p>
+          <h2>Cuatro pasos para salir a <em>pasear.</em></h2>
+          <p>Nos cuentas cómo es tu mascota y coordinamos una experiencia que le siente bien.</p>
+          <a class="enlace-flecha" href="#reserva">Empezar ahora <span>↗</span></a>
+        </div>
+        <div class="pasos">
+          <article class="paso aparece"><span>01</span><div><h3>Cuéntanos de ella</h3><p>Déjanos sus datos, gustos y necesidades en el formulario.</p></div></article>
+          <article class="paso aparece"><span>02</span><div><h3>Elegimos el paseo</h3><p>Revisamos contigo el servicio, la fecha y el horario.</p></div></article>
+          <article class="paso aparece"><span>03</span><div><h3>Confirmamos los detalles</h3><p>Te contactamos para acordar el punto y la persona cuidadora.</p></div></article>
+          <article class="paso aparece"><span>04</span><div><h3>¡A disfrutar!</h3><p>Tu mascota sale a explorar y tú recibes noticias de su paseo.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== NÚMEROS ===== -->
+    <section class="numeros" aria-label="Nuestro compromiso">
+      <div class="contenedor numeros__rejilla">
+        <div class="numero-dato aparece"><strong><span class="contador" data-meta="100">0</span><sup>%</sup></strong><span>atención con cariño</span></div>
+        <div class="numero-dato aparece"><strong><span class="contador" data-meta="4">0</span><sup>+</sup></strong><span>formas de acompañar</span></div>
+        <div class="numero-dato aparece"><strong><span class="contador" data-meta="2">0</span></strong><span>tipos de mascotas, perros y gatos</span></div>
+        <div class="numero-dato aparece"><strong>1<sup> a 1</sup></strong><span>paseo pensado para tu mascota</span></div>
+      </div>
+    </section>
+
+    <!-- ===== PLANES ===== -->
+    <section class="seccion planes" id="planes">
+      <div class="contenedor">
+        <div class="encabezado-seccion aparece">
+          <p class="ceja">Opciones flexibles</p>
+          <h2>El ritmo lo ponen <em>ustedes.</em></h2>
+          <p>Los valores se confirman según la zona, el tiempo y el tipo de servicio.</p>
+        </div>
+        <div class="rejilla-planes">
+          <article class="tarjeta-plan aparece">
+            <p class="plan-nombre">Para probar</p><h3>Un paseo</h3><p class="plan-precio">A tu medida</p>
+            <p>Una salida para conocernos y encontrar el ritmo ideal.</p>
+            <ul><li>Un paseo individual</li><li>Horario por coordinar</li><li>Seguimiento cercano</li></ul>
+            <a class="boton boton--borde" href="#reserva">Consultar valor</a>
+          </article>
+          <article class="tarjeta-plan tarjeta-plan--popular aparece">
+            <span class="plan-etiqueta">El favorito de las patitas</span>
+            <p class="plan-nombre">Para mantener la rutina</p><h3>Semana feliz</h3><p class="plan-precio">Personalizable</p>
+            <p>Más paseos en la semana, con una rutina que tu mascota reconoce.</p>
+            <ul><li>Frecuencia a elección</li><li>Horarios coordinados</li><li>Atención personalizada</li></ul>
+            <a class="boton boton--verde" href="#reserva">Quiero este plan</a>
+          </article>
+          <article class="tarjeta-plan aparece">
+            <p class="plan-nombre">Para consentir</p><h3>Plan a medida</h3><p class="plan-precio">Hablemos</p>
+            <p>Una propuesta pensada para necesidades y horarios especiales.</p>
+            <ul><li>Perros y gatos</li><li>Visitas o paseos</li><li>Detalles personalizados</li></ul>
+            <a class="boton boton--borde" href="#reserva">Armar mi plan</a>
+          </article>
+        </div>
+        <p class="nota-precios">Los precios se acuerdan antes de confirmar la reserva.</p>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIOS ===== -->
+    <section class="seccion testimonios">
+      <div class="contenedor testimonios__rejilla">
+        <div class="testimonios__intro aparece">
+          <p class="ceja">Opiniones de ejemplo · reemplázalas por testimonios reales</p>
+          <h2>Una experiencia que se siente <em>en casa.</em></h2>
+          <p>Queremos que cada familia se sienta tranquila y cada mascota vuelva contenta.</p>
+          <div class="estrellas" aria-label="Cinco estrellas">★★★★★</div>
+        </div>
+        <div class="testimonios__tarjetas">
+          <blockquote class="testimonio aparece"><div class="estrellas" aria-label="Cinco estrellas">★★★★★</div><p>“Me encanta saber que su paseo respeta su ritmo y que vuelve feliz a casa.”</p><footer><span class="avatar">M</span><span><strong>María y Bruno</strong><small>Familia de un explorador</small></span></footer></blockquote>
+          <blockquote class="testimonio testimonio--bajo aparece"><div class="estrellas" aria-label="Cinco estrellas">★★★★★</div><p>“La visita fue muy tranquila. Mi gatita pudo jugar y seguir en su espacio favorito.”</p><footer><span class="avatar avatar--rosa">L</span><span><strong>Laura y Nube</strong><small>Familia de una michi curiosa</small></span></footer></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PREGUNTAS FRECUENTES ===== -->
+    <section class="seccion preguntas" id="preguntas">
+      <div class="contenedor preguntas__rejilla">
+        <div class="preguntas__intro aparece"><p class="ceja">Todo claro antes de salir</p><h2>Preguntas de <em>familia.</em></h2><p>Si tienes otra duda, cuéntanos y la resolvemos contigo.</p><a class="enlace-flecha" href="#contacto">Escríbenos <span>↗</span></a></div>
+        <div class="acordeon" id="acordeon">
+          <details class="pregunta aparece"><summary>¿Pueden pasear gatos?<span>+</span></summary><p>Sí. También ofrecemos visitas a domicilio para jugar, acompañar y atender sus rutinas.</p></details>
+          <details class="pregunta aparece"><summary>¿Qué pasa antes del primer paseo?<span>+</span></summary><p>Conversamos contigo sobre su carácter, hábitos, salud y cualquier detalle que debamos tener presente.</p></details>
+          <details class="pregunta aparece"><summary>¿Cómo se acuerda el precio?<span>+</span></summary><p>Depende del servicio, la duración y la zona. Confirmamos el valor contigo antes de reservar.</p></details>
+          <details class="pregunta aparece"><summary>¿Puedo elegir el horario?<span>+</span></summary><p>Cuéntanos qué horario te sirve y revisaremos la disponibilidad para coordinarlo.</p></details>
+          <details class="pregunta aparece"><summary>¿Qué llevo para el paseo?<span>+</span></summary><p>Su correa o arnés habitual y cualquier indicación especial. Te confirmaremos los detalles al coordinar.</p></details>
+          <details class="pregunta aparece"><summary>¿Cómo solicito una reserva?<span>+</span></summary><p>Completa el formulario y nos pondremos en contacto para confirmar disponibilidad y detalles.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FORMULARIO DE RESERVA ===== -->
+    <section class="seccion reserva" id="reserva">
+      <div class="contenedor reserva__rejilla">
+        <div class="reserva__intro aparece">
+          <p class="ceja">Su próxima aventura empieza aquí</p>
+          <h2>Hagamos espacio para <em>más paseos.</em></h2>
+          <p>Cuéntanos un poquito de tu mascota. Te escribiremos para coordinar los detalles.</p>
+          <div class="reserva__nota"><span>🐾</span><p>La solicitud no confirma automáticamente la reserva. Primero revisaremos disponibilidad contigo.</p></div>
+        </div>
+        <form class="formulario-reserva aparece" id="formReserva" novalidate>
+          <div class="formulario-reserva__rejilla">
+            <label class="campo"><span>Nombre del dueño</span><input id="reservaDueno" name="dueno" autocomplete="name" required><small class="error-campo"></small></label>
+            <label class="campo"><span>Teléfono</span><input id="reservaTelefono" name="telefono" type="tel" autocomplete="tel" required><small class="error-campo"></small></label>
+            <label class="campo"><span>Correo electrónico</span><input id="reservaCorreo" name="correo" type="email" autocomplete="email" required><small class="error-campo"></small></label>
+            <label class="campo"><span>Nombre de tu mascota</span><input id="reservaMascota" name="mascota" required><small class="error-campo"></small></label>
+            <label class="campo"><span>Tipo de mascota</span><select id="reservaTipo" name="tipo" required><option value="">Elige una opción</option><option>Perro</option><option>Gato</option></select><small class="error-campo"></small></label>
+            <label class="campo"><span>Tamaño</span><select id="reservaTamano" name="tamano" required><option value="">Elige una opción</option><option>Pequeño</option><option>Mediano</option><option>Grande</option><option>No aplica</option></select><small class="error-campo"></small></label>
+            <label class="campo"><span>Fecha preferida</span><input id="reservaFecha" name="fecha" type="date" required><small class="error-campo"></small></label>
+            <label class="campo"><span>Hora preferida</span><input id="reservaHora" name="hora" type="time" required><small class="error-campo"></small></label>
+            <label class="campo campo--ancho"><span>Servicio</span><select id="reservaServicio" name="servicio" required><option value="">Elige un servicio</option><option>Paseo individual</option><option>Paseo de exploración</option><option>Visita para gatos</option><option>Paseo en compañía</option></select><small class="error-campo"></small></label>
+            <label class="campo campo--ancho"><span>Cuéntanos algo más (opcional)</span><textarea id="reservaComentarios" name="comentarios" rows="3" placeholder="Gustos, cuidados o detalles importantes"></textarea></label>
+          </div>
+          <button class="boton boton--verde boton--enviar" type="submit">Enviar solicitud <span>→</span></button>
+          <p class="mensaje-exito" id="mensajeExito" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== PIE DE PÁGINA ===== -->
+  <footer class="pie" id="contacto">
+    <div class="contenedor pie__principal">
+      <div class="pie__marca"><a class="marca marca--pie" href="#inicio"><img src="img/logo.svg" alt="Mascotas y Mascoticas, inicio" width="250" height="68"></a><p>Paseos felices, mascotas felices.</p></div>
+      <div><h2>Explora</h2><a href="#servicios">Servicios</a><a href="#planes">Planes</a><a href="#preguntas">Preguntas frecuentes</a></div>
+      <div><h2>Hablemos</h2><a href="#reserva">Solicitar una reserva</a><a href="gestion.html" target="_blank" rel="noopener noreferrer">Gestión de paseos</a><p class="pie__contacto">Agrega aquí tu teléfono y correo de contacto.</p></div>
+      <div class="pie__direccion"><h2>Una ciudad más amable</h2><p>Servicio sujeto a disponibilidad en tu zona.</p><a class="enlace-flecha" href="#reserva">Consulta cobertura <span>↗</span></a></div>
+    </div>
+    <div class="contenedor pie__final"><span>© <span id="anioActual"></span> Mascotas y Mascoticas</span><span>Hecho con cariño y muchas patitas <b>♥</b></span></div>
+  </footer>
+
+  <a class="whatsapp-flotante" id="botonWhatsApp" href="#reserva" aria-label="Contactar para reservar un paseo">✆<span>Reserva tu paseo</span></a>
+  <button class="volver-arriba" id="volverArriba" type="button" aria-label="Volver arriba">↑</button>
+  <script src="sitio.js"></script>
+</body>
+</html>
