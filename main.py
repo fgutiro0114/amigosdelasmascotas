@@ -1,5 +1,8 @@
+from pathlib import Path
+
 from fastapi import FastAPI, Body
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.staticfiles import StaticFiles
 import modelo
 import controlador
 
@@ -92,3 +95,11 @@ def actualizar_cita(id: int, datos: dict = Body()):
 @app.delete("/citas/{id}")
 def eliminar_cita(id: int):
     return controlador.eliminar_cita_controlador(id)
+
+
+# Servir el sitio estático junto con la API desde el mismo origen.
+app.mount(
+    "/",
+    StaticFiles(directory=Path(__file__).parent / "docs", html=True),
+    name="sitio",
+)

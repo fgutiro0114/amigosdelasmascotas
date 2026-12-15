@@ -1,7 +1,9 @@
+import os
 import sqlite3
 
 def conectar():
-    conexion = sqlite3.connect("paseadores.db")
+    ruta_db = os.environ.get("DATABASE_PATH", "paseadores.db")
+    conexion = sqlite3.connect(ruta_db)
     conexion.row_factory = sqlite3.Row
     conexion.execute("PRAGMA foreign_keys = ON")
     return conexion

@@ -2,7 +2,10 @@
 // CONFIGURACIÃ“N DE LA API
 // ==========================================
 
-let urlApi = "http://127.0.0.1:8000"
+let urlApi = window.location.hostname.endsWith(".app.github.dev")
+        || window.location.hostname.endsWith(".onrender.com")
+    ? ""
+    : "http://127.0.0.1:8000"
 
 
 // ==========================================
